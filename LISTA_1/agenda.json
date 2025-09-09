@@ -1,0 +1,15 @@
+[
+    {
+        "nome": "felipe",
+        "telefones": [
+            "899999",
+            "894444",
+            "895555"
+        ],
+        "emails": [
+            "fe@gmail.com",
+            "fe@outlook.com",
+            "fe@bool.com"
+        ]
+    }
+]
